@@ -38,8 +38,8 @@ It's nine pm
 
 Use the audio clips found here to give your clock a voice.
 
---
+---
 
 # Notes, ideas, additional information
 
-[Reddit page]()
+[Reddit page](https://www.reddit.com/r/dailyprogrammer/comments/6jr76h/20170627_challenge_321_easy_talking_clock/)
