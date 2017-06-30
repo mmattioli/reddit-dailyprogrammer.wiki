@@ -21,7 +21,7 @@ You may go for a CLI version or GUI version.
 4
 ```
 
-Challenge Output
+## Challenge Output
 
 ```
  1  2  3  4 5
