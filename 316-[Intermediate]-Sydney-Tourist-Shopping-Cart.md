@@ -60,6 +60,7 @@ SK SK BC
 ## Credit
 
 This challenge [was posted](https://www.reddit.com/r/dailyprogrammer_ideas/comments/42n3zu/sydney_tourist_shopping_cart/) by [/u/peterbarberconsult](https://www.reddit.com/u/peterbarberconsult) in [/r/dailyprogrammer_ideas](https://www.reddit.com/r/dailyprogrammer_ideas) quite a while ago, many thanks! If you have an idea please feel free to share it, there's a chance we'll use it.
+
 ---
 
 # Notes, ideas, additional information
