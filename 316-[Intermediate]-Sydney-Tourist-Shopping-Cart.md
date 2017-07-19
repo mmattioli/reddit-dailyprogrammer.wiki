@@ -9,6 +9,7 @@ This challenge is to build a tourist booking engine where customers can book tou
 |OH|Opera house tour|$300.00|
 |BC|Sydney Bridge Climb|$110.00|
 |SK|Sydney Sky Tower|$30.00|
+
 As we want to attract attention, we intend to have a few weekly specials.
 * We are going to have a 3 for 2 deal on opera house ticket. For example, if you buy 3 tickets, you will pay the price of 2 only getting another one completely free of charge.
 * We are going to give a free Sky Tower tour for with every Opera House tour sold.
