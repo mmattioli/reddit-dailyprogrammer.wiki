@@ -52,4 +52,4 @@ Which improves delivery efficiency most?
 
 [Reddit page](https://www.reddit.com/r/dailyprogrammer/comments/39ixxi/20150612_challenge_218_hard_elevator_scheduling/)
 
-[Golang SliceTricks](https://github.com/golang/go/wiki/SliceTricks)
+[Golang slice manipulation techniques](https://github.com/golang/go/wiki/SliceTricks)
