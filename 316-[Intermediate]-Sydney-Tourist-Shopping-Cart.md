@@ -28,7 +28,7 @@ sp.total();
 
 Your task is to implement the shopping cart system described above. You'll have to figure out the promotionalRules structure, for example.
 
-## Input Description
+## Input description
 
 You'll be given an order, one order per line, using the IDs above. Example:
 
@@ -48,7 +48,7 @@ OH, SK  = 300.00
 BC, BC, BC, BC, BC, OH = 750
 ```
 
-## Challenge Input
+## Challenge input
 
 ```
 OH OH OH BC SK
