@@ -11,7 +11,7 @@ Make sure you see the bonus questions after the challenge input.
 
 You'll be given a single integer N on a line. The first N lines will identify elevator cars and with these fields: Car identifier, capacity, vertical speed in floors per second, and starting floor. Assume instantaneous getting on or off the elevator for the riders once you arrive on the floor. Assume that the elevator is able to leave with the rider as soon as it is able, but it may linger waiting for more people to arrive - the choice is yours.
 
-Example:
+### Example
 
 ```
 C1 12 .1 1
@@ -20,7 +20,7 @@ C1 12 .1 1
 This translates to Car 1, capacity of 12 people, moves at .1 floors per second (ten seconds to traverse a floor up or down), and starting at floor 1.
 Then you'll get another integer on a line, M. The next M lines will show riders, with fields: Rider identification, elevator request time in seconds, source floor and destination floor. Rider identification numbers will be stable, meaning the rider will have the same identifier the entire exercise.
 
-Example:
+### Example
 
 ```
 R1 0 1 4
