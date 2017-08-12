@@ -4,15 +4,15 @@
 
 No more hiding from your alarm clock! You've decided you want your computer to keep you updated on the time so you're never late again. A talking clock takes a 24-hour time and translates it into words.
 
-## Input Description
+## Input description
 
 An hour (0-23) followed by a colon followed by the minute (0-59).
 
-## Output Description
+## Output description
 
 The time in words, using 12-hour format followed by am or pm.
 
-## Sample Input data
+## Sample input data
 
 ```
 00:00
@@ -23,7 +23,7 @@ The time in words, using 12-hour format followed by am or pm.
 21:00
 ```
 
-## Sample Output data
+## Sample output data
 
 ```
 It's twelve am
