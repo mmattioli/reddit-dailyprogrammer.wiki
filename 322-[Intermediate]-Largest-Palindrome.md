@@ -4,15 +4,15 @@
 
 Write a program that, given an integer input n, prints the largest integer that is a palindrome and has two factors both of string length n.
 
-## Input Description
+## Input description
 
 An integer
 
-## Output Description
+## Output description
 
 The largest integer palindrome who has factors each with string length of the input.
 
-## Sample Input
+## Sample input
 
 ```
 1
@@ -20,7 +20,7 @@ The largest integer palindrome who has factors each with string length of the in
 2
 ```
 
-## Sample Output
+## Sample output
 
 ```
 9
