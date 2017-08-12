@@ -7,7 +7,7 @@ Most of us have seen and ridden elevators - you crazy folks in the UK and common
 For this challenge, you'll have to answer those questions. You're designing an elevator scheduling algorithm for a building and you have plenty of riders to keep happy. You can have any algorithm you want as long as you stick to the constraints - the cars have a fixed capacity and speed.
 Make sure you see the bonus questions after the challenge input.
 
-## Input Description
+## Input description
 
 You'll be given a single integer N on a line. The first N lines will identify elevator cars and with these fields: Car identifier, capacity, vertical speed in floors per second, and starting floor. Assume instantaneous getting on or off the elevator for the riders once you arrive on the floor. Assume that the elevator is able to leave with the rider as soon as it is able, but it may linger waiting for more people to arrive - the choice is yours.
 
@@ -28,11 +28,11 @@ R1 0 1 4
 
 This translates to Rider 1 who at time point 0 wants to go from floor 1 to floor 4. Riders will not transit floors without an elevator.
 
-## Output Description
+## Output description
 
 The main thing to show in the output is the time point at which all requests have been satisfied. (Yes, this is trying to get you guys to compete for the most efficient algorithm). Optionally show all intermediate steps and journeys, and wait times for riders.
 
-## Challenge Input
+## Challenge input
 
 This was randomly generated, and so it has a few "oddities" in it, like riders who get on and off on the same floor, and riders who change their destination in the next second (e.g. in the middle of a ride). You still have to satisfy every request.
 
