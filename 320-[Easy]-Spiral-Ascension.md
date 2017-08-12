@@ -13,7 +13,7 @@ Let the user enter a number.
 Note the proper spacing in the below example. You'll need to know the number of digits in the biggest number.
 You may go for a CLI version or GUI version.
 
-## Challenge Input
+## Challenge input
 
 ```
 5
@@ -21,7 +21,7 @@ You may go for a CLI version or GUI version.
 4
 ```
 
-## Challenge Output
+## Challenge output
 
 ```
  1  2  3  4 5
