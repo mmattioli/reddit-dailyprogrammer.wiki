@@ -11,7 +11,7 @@ All drivers take 1 minute to go from one stop to another and the gossip exchange
 
 All drivers drive 8 hours a day so you have a maximum of 480 minutes to get all the gossiping around.
 
-## Input Description
+## Input description
 
 You will receive all the driver routes. Not all drivers have a route of the same length
 
@@ -30,7 +30,7 @@ You will receive all the driver routes. Not all drivers have a route of the same
 5 2 8
 ```
 
-## Output Description
+## Output description
 
 The number of stops it takes to have all drivers on board with the latest gossips
 
@@ -48,7 +48,7 @@ never
 
 If there is even one driver who does not have all the gossips by the end of the day, the answer is never.
 
-## Challenge Input
+## Challenge input
 
 ### Input 1
 
